@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Use os tokens do main.css se quiser compor design custom por cima */

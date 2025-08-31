@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MINMAL — Execução sem atrito</title>
+  <meta name="description" content="MINMAL é o estúdio de utilitários diretos ao ponto. Ferramentas que viram resultado — começando por PickInk e PDFMITO.">
+  <meta name="theme-color" content="#0B0A12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta property="og:title" content="MINMAL — Execução sem atrito">
+  <meta property="og:description" content="Ferramentas que viram resultado. Comece com PickInk e PDFMITO.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.minmal.tools/">
+  <meta property="og:image" content="/assets/og/minmal_og.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/icon_minmal.svg">
+  <link rel="stylesheet" href="/css/main.css">
+  <!-- Se quiser Tailwind + DaisyUI, gere css/tailwind.build.css e descomente abaixo -->
+  <!-- <link rel="stylesheet" href="/css/tailwind.build.css"> -->
+</head>
+<body>
+  <!-- HEADER -->
+  <div class="top">
+    <div class="container top-inner">
+      <a class="brand" href="/"><img src="/assets/logos/logo_minmal_light.svg" alt="MINMAL"></a>
+      <div class="grow"></div>
+      <div role="switch" tabindex="0" aria-checked="false" class="switch" title="Alternar tema"></div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Execução sem atrito.<br>Ferramentas que viram resultado.</h1>
+        <p class="lead">MINMAL é um estúdio de utilitários focados no essencial. Zero firula — só o que move o ponteiro. Comece com <strong>PickInk</strong> (cores de precisão) e <strong>PDFMITO</strong> (PDFs no ponto).</p>
+        <div class="cta">
+          <a class="btn primary" href="#produtos">Ver produtos</a>
+          <a class="btn ghost" href="#como-funciona">Como funciona</a>
+        </div>
+      </div>
+      <div>
+        <div class="cards">
+          <div class="card">
+            <div class="row"><span class="chip">Utilitário</span></div>
+            <div class="thumb"><img src="/assets/logos/logo_pickink_light.svg" alt="PickInk"></div>
+            <p class="lead" style="font-size:14px;margin:10px 0 0">Eyedropper moderno. Capture, salve e exporte paletas com precisão.</p>
+          </div>
+          <div class="card">
+            <div class="row"><span class="chip">Utilitário</span></div>
+            <div class="thumb"><img src="/assets/logos/logo_pdfmito_light.svg" alt="PDFMITO"></div>
+            <p class="lead" style="font-size:14px;margin:10px 0 0">PDFs sem sofrimento: comprimir, juntar, dividir e converter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="produtos" class="section">
+    <div class="container">
+      <div class="title">
+        <h2 style="margin:0">Produtos</h2>
+        <small style="color:var(--muted)">Free hoje. Plus e Pro quando fizer sentido.</small>
+      </div>
+      <div class="grid">
+        <article class="product">
+          <div class="head">
+            <img src="/assets/logos/logo_pickink_light.svg" alt="PickInk">
+            <strong>PickInk</strong>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted)">Seletor de cores de precisão com histórico, paletas e exportação.</p>
+          <div class="actions">
+            <a class="btn primary" href="/pickink/">Abrir Free</a>
+            <a class="btn" href="/pickink/#faq">Ver detalhes</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="head">
+            <img src="/assets/logos/logo_pdfmito_light.svg" alt="PDFMITO">
+            <strong>PDFMITO</strong>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted)">Compressão, merge, split e conversões comuns — rápido e simples.</p>
+          <div class="actions">
+            <a class="btn primary" href="/pdfmito/">Abrir Free</a>
+            <a class="btn" href="/pdfmito/#faq">Ver detalhes</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" class="section">
+    <div class="container">
+      <h2 style="margin:0 0 14px">Como a MINMAL constrói utilitários</h2>
+      <div class="features">
+        <div class="feature"><h3>1. Essencial primeiro</h3><p style="color:var(--muted)">Recortes claros de problema. Entrega enxuta, rápida e útil no dia 1.</p></div>
+        <div class="feature"><h3>2. Design funcional</h3><p style="color:var(--muted)">Interface sem atrito, tokens consistentes e responsividade nativa.</p></div>
+        <div class="feature"><h3>3. Iteração real</h3><p style="color:var(--muted)">Feedback curto → versão nova. Prioridade para o que gera impacto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 style="margin:0 0 14px">FAQ</h2>
+      <div class="faq">
+        <div class="qa"><strong>A MINMAL é open-source?</strong><p style="color:var(--muted);margin:8px 0 0">Alguns módulos sim, outros proprietários. Foco em execução e clareza de licença.</p></div>
+        <div class="qa"><strong>Como funcionam as versões?</strong><p style="color:var(--muted);margin:8px 0 0">Free hoje. Plus/Pro quando fizer sentido — sem pressa, sem ruído.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <small>© <span id="year"></span> MINMAL.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
